@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\SonGoku\\Desktop\\5-oy 10-dars\\logs\\.48eaee7e72f94dc5898d5efd50a944d3f8da9344-audit.json",
+    "files": [
+        {
+            "date": 1767797514840,
+            "name": "C:\\Users\\SonGoku\\Desktop\\5-oy 10-dars\\logs\\error-logs-2026-01-07.log",
+            "hash": "e918a10bad6a5c6941d29785e694a799fddd162311e3fb92538405756587d92a"
+        }
+    ],
+    "hashType": "sha256"
+}

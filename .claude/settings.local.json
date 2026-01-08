@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.figma.com)",
+      "Bash(npm install:*)",
+      "Bash(del /f controllerbook.controller.js controllerauthor.controller.js controllerbook-quotes.controller.js)",
+      "Bash(del /f schemabook.schema.js schemaauthor.schema.js schemabook-quotes.schema.js)",
+      "Bash(del /f routerbook.routes.js routerauthor.routes.js routerbook-qutes.routes.js)"
+    ]
+  }
+}
